@@ -2,7 +2,7 @@
 @font-face{font-family:Grenze;src:url(fonts/body.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Grenze;font-weight:700;src:url(fonts/body-b.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Grenze;font-style:italic;src:url(fonts/body-i.woff2) format("woff2");font-display:swap}
-:root{--weld:#12352a;--deep:#0b211b;--wool:#f1e7cf;--ink:#1d1a16;--madder:#9e2f28;--woad:#234a72;--gold:#e2b44c;--pink:#eeb3b0;--stone:#b9b3a4;--h:Gotisch,"Old English Text MT",serif}
+:root{--weld:#141728;--deep:#0a0b15;--wool:#f1e7cf;--ink:#1d1a16;--madder:#6e1a2a;--woad:#1a2744;--gold:#e2b44c;--pink:#eeb3b0;--stone:#b9b3a4;--h:Gotisch,"Old English Text MT",serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--deep);color:var(--wool);font:400 1.28rem/1.42 Grenze,Georgia,serif}
@@ -18,9 +18,9 @@ section{scroll-margin-top:3.2rem}
 .lede{margin-top:.9rem;max-width:34rem}
 .woven::before{content:"";position:absolute;left:0;right:0;top:0;height:22px;background:url(img/border.svg) 50% 0/81px 22px repeat-x}
 .woven{padding-top:calc(clamp(3.4rem,9vw,6rem) + 22px)}
-.wool{background:var(--wool);color:var(--ink)}
-.flowers{background:var(--weld) url(img/flowers.svg) 50% 0/260px}
-.madder{background:var(--madder)}.woad{background:var(--woad)}.dark{background:var(--deep)}
+.wool{background:linear-gradient(#0a0b1599,#0a0b15e0 24rem,#0a0b15 44rem),#0a0b15 url(img/bg-marrow.jpg) 50% 0/auto 44rem no-repeat;color:var(--wool)}#order{background-image:linear-gradient(#0a0b1599,#0a0b15e0 22rem,#0a0b15 40rem),url(img/bg-road.jpg);background-size:auto,auto 40rem}@media(min-width:1050px){.wool,#order{background-size:auto,100% auto}}
+.flowers{background:radial-gradient(ellipse 90% 26rem at 50% 0,#d8913a2e,#0000),var(--weld) url(img/wall.jpg) 50% 0/520px}
+.madder{background:radial-gradient(ellipse 90% 34rem at 50% 0,#5c1526,#2a0a14)}.woad{background:var(--woad)}.dark{background:var(--deep)}
 
 .hero{position:relative;height:calc(100svh - 3.3rem);min-height:39rem;max-height:62rem;overflow:hidden;background:#111b33}
 .hero .art{position:absolute;inset:auto 0 0;height:66%;-webkit-mask:linear-gradient(#0000,#000 24%);mask:linear-gradient(#0000,#000 24%)}
@@ -39,9 +39,9 @@ section{scroll-margin-top:3.2rem}
 .nav a:hover{color:var(--gold)}
 
 .two{display:grid;gap:2.2rem}.two p+p,.two h2+p{margin-top:1rem}
-.tag{display:block;margin-top:1.4rem;font:400 1.75rem/1.05 var(--h);color:var(--madder)}
-dl>div{padding:.9rem 0;border-top:2px solid #1d1a1626}
-dt{font:400 1.75rem/1 var(--h);color:var(--madder)}dd{margin-top:.25rem}
+.tag{display:block;margin-top:1.4rem;font:400 1.75rem/1.05 var(--h);color:var(--gold)}
+dl>div{padding:.9rem 0;border-top:2px solid #f1e7cf33}
+dt{font:400 1.75rem/1 var(--h);color:var(--gold)}dd{margin-top:.25rem}
 
 /* a man and his dragon share one window */
 .pairs{display:grid;gap:3.6rem 3rem;margin-top:2.6rem}
@@ -84,9 +84,9 @@ dt{font:400 1.75rem/1 var(--h);color:var(--madder)}dd{margin-top:.25rem}
 .picks{display:grid;gap:1.7rem;margin-top:1.4rem}
 .pick video{display:block;width:100%;aspect-ratio:5/2;background:#000}.pick span{display:block;margin-top:.5rem}
 .order{margin-top:2rem;counter-reset:o}
-.order button{display:grid;grid-template-columns:2.6rem 3.9rem 1fr;gap:.9rem;align-items:center;width:100%;padding:.7rem 0;border-top:2px solid #1d1a1622}
+.order button{display:grid;grid-template-columns:2.6rem 3.9rem 1fr;gap:.9rem;align-items:center;width:100%;padding:.7rem 0;border-top:2px solid #f1e7cf2b}
 .order li{counter-increment:o}
-.order button::before{content:counter(o);font:400 2.3rem/1 var(--h);color:var(--madder);text-align:center}
+.order button::before{content:counter(o);font:400 2.3rem/1 var(--h);color:var(--gold);text-align:center}
 .order img{width:3.9rem;height:3.9rem;border-radius:50%}
 .order .dr img{outline:3px solid var(--gold);outline-offset:-3px}
 .order b{display:block;font:400 1.65rem/1 var(--h)}.order span span{display:block;font-size:1.14rem;line-height:1.25;margin-top:.2rem}
@@ -117,7 +117,7 @@ dt{font:400 1.75rem/1 var(--h);color:var(--madder)}dd{margin-top:.25rem}
 footer{padding:2.6rem 0 3.4rem;background:var(--deep)}footer p+p{margin-top:.8rem}
 
 dialog{border:0;padding:0;margin:0 0 0 auto;width:min(100%,62rem);max-width:none;height:100dvh;max-height:none;background:var(--deep);color:var(--wool);overflow-y:auto;overscroll-behavior:contain}
-dialog::backdrop{background:#050d0bd9}
+dialog::backdrop{background:#05060cd9}
 .bar{position:sticky;top:0;z-index:5;height:0;text-align:right}
 .close{background:var(--wool);color:var(--ink);padding:.65rem 1.2rem;font-weight:700}
 .prof .pic{position:relative;background:#000;overflow:hidden}
@@ -148,10 +148,10 @@ dialog::backdrop{background:#050d0bd9}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}#snow{display:none}}
 
-/* plain cloth behind words in the flowered sections */
-.flowers .head{background:var(--weld);box-shadow:0 0 0 1.1rem var(--weld);width:fit-content;max-width:100%}
-.names{padding:.8rem .3rem .75rem;background:var(--weld)}
-#websvg{background:var(--weld);border-radius:50%/48%;box-shadow:0 0 0 .5rem var(--weld)}
+/* the two sections with the castle wall */
+.flowers .head{text-shadow:0 2px 8px #000}
+.names{padding:.5rem .3rem .4rem;text-shadow:0 2px 6px #000}
+#websvg{background:radial-gradient(closest-side,#0a0b15d9 82%,#0a0b1500)}
 .webbox{margin-top:2.600rem}
 .lid2[aria-expanded=true] .top{transform:translate(4%,52%) rotate(-15deg)}
 @media(min-width:760px){

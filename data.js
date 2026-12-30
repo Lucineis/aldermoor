@@ -118,19 +118,19 @@ slow:["Take it slowly",["skarn","garrick","emeric"],"A whole winter by the fire,
 bicker:["Let's fight",["dax","bram","peregrine"],"Three men who'd rather argue than say it."]};
 
 window.PLACES=[
-{id:"glasshouse",x:88,y:62,name:"The Glass House",who:["skarn"],text:"A palace inside a glacier. He's got fifty names cut into the wall, one for every bride, and a library that nobody ever returns books to."},
-{id:"varghall",x:196,y:92,name:"Varghall",who:["torsten"],text:"A great carved hall above a frozen fjord. Two hundred people live there. They'll tell you there's a draft at the third table, and they'll pass it the salt."},
-{id:"monastery",x:312,y:104,name:"Saint Aldred-in-the-Snow",who:["aurelian","balthazar"],text:"Twelve monks, one goat and a vineyard at the top of a mountain, where no vineyard should be. Further up, there's a hole in the rock. Don't go in. If it speaks to you, be polite."},
-{id:"marrow",x:98,y:208,name:"The Marrow Fields",who:["isembard","torsten"],text:"Nothing's grown here for sixty years. The songs call it a victory. People who were there don't sing them."},
-{id:"gallows",x:300,y:262,name:"Gallows House",who:["corwin","isembard"],text:"A tall black house on the hill outside the east gate. There's a goose. There's a jar of pennies by the bed. If you hear somebody complaining about the claret, it's the drains."},
-{id:"carrow",x:212,y:276,name:"Carrow Castle",who:["hadrian","sargon","garrick"],text:"The throne's in the great hall, and the chain's eleven feet and four inches long. Everybody who lives here has tried to work out exactly where it stops."},
-{id:"garden",x:166,y:306,name:"The Walled Garden",who:["evaric"],text:"It's behind the chapel. The kitchen boys dare each other to look over the wall at the statue. Sometimes it's in a different place, and there's fresh tea."},
-{id:"grayhouse",x:238,y:322,name:"The Gray House",who:["emeric","sylvain"],text:"Nine doors and no number. If you can find it, he wanted you to. Knock at the wrong one and you'll come out in a fish shop."},
-{id:"brindle",x:86,y:366,name:"Brindle Cross",who:["dax"],text:"A nice little wool town. Go down the steps at the back of the shop, and give the woman a penny. Mind the drake."},
-{id:"road",x:158,y:398,name:"The Long Road",who:["bram"],text:"It's three weeks from one end to the other, if you go straight. He hasn't gone straight yet. There's a charge for that."},
-{id:"folly",x:296,y:388,name:"The Folly",who:["leofric"],text:"A crooked white tower with a moat, an orchard and eleven dogs. It was built by somebody who lost interest halfway up."},
-{id:"cinder",x:104,y:492,name:"Cinder Hold",who:["sargon","peregrine"],text:"A fortress on the southern cliffs, where the last free dragons lived. It was empty for thirteen years. There's washing out on the line again."},
-{id:"larkspur",x:292,y:500,name:"Larkspur Bay",who:["balthazar"],text:"A small bright fishing town with a lighthouse, and a cottage with a blue door. Everybody here's very nice. The new lodger's been asking them what a Tuesday is."}
+{id:"glasshouse",x:66,y:51,name:"The Glass House",who:["skarn"],text:"A palace inside a glacier. He's got fifty names cut into the wall, one for every bride, and a library that nobody ever returns books to."},
+{id:"varghall",x:217,y:49,name:"Varghall",who:["torsten"],text:"A great carved hall above a frozen fjord. Two hundred people live there. They'll tell you there's a draft at the third table, and they'll pass it the salt."},
+{id:"monastery",x:346,y:73,name:"Saint Aldred-in-the-Snow",who:["aurelian","balthazar"],text:"Twelve monks, one goat and a vineyard at the top of a mountain, where no vineyard should be. Further up, there's a hole in the rock. Don't go in. If it speaks to you, be polite."},
+{id:"marrow",x:74,y:146,name:"The Marrow Fields",who:["isembard","torsten"],text:"Nothing's grown here for sixty years. The songs call it a victory. People who were there don't sing them."},
+{id:"gallows",x:354,y:184,name:"Gallows House",who:["corwin","isembard"],text:"A tall black house on the hill outside the east gate. There's a goose. There's a jar of pennies by the bed. If you hear somebody complaining about the claret, it's the drains."},
+{id:"carrow",x:223,y:168,name:"Carrow Castle",who:["hadrian","sargon","garrick"],text:"The throne's in the great hall, and the chain's eleven feet and four inches long. Everybody who lives here has tried to work out exactly where it stops."},
+{id:"garden",x:89,y:219,name:"The Walled Garden",who:["evaric"],text:"It's behind the chapel. The kitchen boys dare each other to look over the wall at the statue. Sometimes it's in a different place, and there's fresh tea."},
+{id:"grayhouse",x:199,y:291,name:"The Gray House",who:["emeric","sylvain"],text:"Nine doors and no number. If you can find it, he wanted you to. Knock at the wrong one and you'll come out in a fish shop."},
+{id:"brindle",x:64,y:341,name:"Brindle Cross",who:["dax"],text:"A nice little wool town. Go down the steps at the back of the shop, and give the woman a penny. Mind the drake."},
+{id:"road",x:163,y:395,name:"The Long Road",who:["bram"],text:"It's three weeks from one end to the other, if you go straight. He hasn't gone straight yet. There's a charge for that."},
+{id:"folly",x:327,y:324,name:"The Folly",who:["leofric"],text:"A crooked white tower with a moat, an orchard and eleven dogs. It was built by somebody who lost interest halfway up."},
+{id:"cinder",x:96,y:443,name:"Cinder Hold",who:["sargon","peregrine"],text:"A fortress on the southern cliffs, where the last free dragons lived. It was empty for thirteen years. There's washing out on the line again."},
+{id:"larkspur",x:312,y:471,name:"Larkspur Bay",who:["balthazar"],text:"A small bright fishing town with a lighthouse, and a cottage with a blue door. Everybody here's very nice. The new lodger's been asking them what a Tuesday is."}
 ];
 
 // Put the place id in here once there's a picture for it in img/scenes (like "varghall").

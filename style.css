@@ -174,3 +174,7 @@ dialog::backdrop{background:#05060cd9}
 
 /* the two series banners */
 .cast{display:grid;gap:12px;padding:12px;background:var(--deep)}.cast video{display:block;width:100%;height:auto}@media(min-width:900px){.cast{grid-template-columns:1fr 1fr;max-width:1500px;margin-inline:auto}}
+
+/* painted map */
+#mapsvg{box-shadow:0 0 0 3px #1d1a16,0 0 0 6px var(--gold),0 16px 40px #000a}
+.pin .c{filter:drop-shadow(0 1px 3px #000)}

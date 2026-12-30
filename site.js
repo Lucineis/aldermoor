@@ -41,7 +41,7 @@ function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();
  ${m.last?'<p class="warn">Leave him until last. Everybody turns up at the end of his.</p>':m.id==="aurelian"?'<p class="warn">Keep his tenth greeting back until you\'ve played the others.</p>':""}
  ${link?`<a class="go" href="${encodeURI(link)}" target="_blank" rel="noopener">Play ${m.s}</a>`:""}
  <p class="said">"${m.quote}"</p>
- <h3>Who you are</h3><p>${m.you}</p><p class="g">Luci plays ${m.girl}</p>${(window.GIRLS||[]).includes(m.id)?`<img class="girl" src="img/girls/${m.id}.jpg" alt="" loading="lazy">`:""}
+
  <h3>${d?(m.last?"The man who read to him":"The man who got him"):(m.id==="aurelian"?"The dragon who listened":"The dragon he got")}</h3><p>${pr[2]}</p>
  <h3>Everybody else</h3>${ties(m)}
  ${n?`<button class="next" data-man="${n.id}"><img src="img/faces/${n.id}.jpg" alt=""><span>Next in the story<b>${n.name}</b></span></button>`:""}</div></div>`;

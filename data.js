@@ -134,7 +134,7 @@ window.PLACES=[
 ];
 
 // Put the place id in here once there's a picture for it in img/scenes (like "varghall").
-window.SCENES=["glasshouse","garden","road","carrow","brindle","grayhouse","gallows","monastery","marrow","varghall","larkspur","cinder"];
+window.SCENES=["glasshouse","garden","road","carrow","brindle","grayhouse","gallows","monastery","marrow","varghall","larkspur","cinder","folly"];
 // Put the man's id in here once his girl's picture is in img/girls (like "corwin").
 window.GIRLS=[];
 

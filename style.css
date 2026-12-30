@@ -171,3 +171,7 @@ dialog::backdrop{background:#050d0bd9}
 
 /* keep pictures in a row level, whatever length the words under them are */
 .picks{align-items:start}@media(min-width:760px){.picks .pick:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - .85rem)}}
+
+/* everybody together, moving */
+.cast{background:var(--weld)}.cast video{display:block;width:100%;height:auto;max-width:1600px;margin-inline:auto}
+.cast+.woven::before{display:none}.cast+.woven{padding-top:clamp(3.4rem,9vw,6rem)}

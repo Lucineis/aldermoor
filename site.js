@@ -18,7 +18,7 @@ const cof=$(".coffin");
 function tally(){const n=open.size,all=n===8;$$(".pair").forEach(p=>{const o=open.has(p.dataset.p);p.classList.toggle("open",o);$(".lock",p).setAttribute("aria-pressed",o);$(".fate",p).hidden=!o});
  $$(".fl",cof).forEach((f,i)=>f.classList.toggle("on",i<n));cof.classList.toggle("open",all);
  $("h3",cof).textContent=all?"Well, go on, look":"It's nailed shut";
- $("p",cof).textContent=all?"It's empty. It always was. There's just a cork at the bottom, and it smells of absolutely terrible wine.":n?`${n} of 8 dragons are loose. Let the rest of them out, and somebody'll come and open it.`:"Let all eight dragons out, and one of them will take the lid off for you.";
+ $("p",cof).textContent=all?"It's empty. It always was. There's just a cork at the bottom, and it smells of absolutely terrible wine.":n?`${n===1?"One dragon's":n+" dragons are"} loose. Let the rest of them out, and somebody'll come and open it.`:"Let all of the dragons out, and one of them will take the lid off for you.";
  $(".plain",cof).textContent=all?"Lock them all up again":"Just let them all out";
  try{localStorage.setItem("aldermoor",JSON.stringify([...open]))}catch{}}
 $(".pairs").addEventListener("click",e=>{const l=e.target.closest(".lock");if(!l)return;const p=l.closest(".pair"),id=p.dataset.p;

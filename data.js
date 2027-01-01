@@ -158,4 +158,4 @@ window.SECRETS=[
 ];
 
 // men whose painted frame is in img/frames (id-top, id-mid, id-bot)
-window.FRAMED=["sargon","hadrian","isembard","corwin","garrick","evaric","torsten","skarn"];
+window.FRAMED=["dax","bram","sylvain","emeric","sargon","hadrian","isembard","corwin","garrick","evaric","torsten","skarn"];

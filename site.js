@@ -51,10 +51,13 @@ function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();
 dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest(".close"))return dlg.close();
  const s=e.target.closest(".shiftb");if(s){const o=dlg.querySelector(".pic").classList.toggle("shift");s.textContent=o?"Bring him back":"Make him a dragon";s.setAttribute("aria-pressed",o)}});
 dlg.addEventListener("close",()=>{document.title=TITLE;if(by(location.hash.slice(1)))history.replaceState(null,"",location.pathname+location.search);scrollTo({top:home,behavior:"instant"})});
-// make the page a whole number of middle pieces tall, so the painted sides join up with the bottom
-function snap(){const p=$("#prof .prof");if(!p||!dlg.classList.contains("framed"))return;p.style.minHeight="";const c=getComputedStyle(dlg),pr=document.createElement("i");pr.style.cssText="position:absolute;width:var(--fw)";p.append(pr);const f=pr.offsetWidth;pr.remove();
- const v=k=>parseFloat(c.getPropertyValue(k))*f,H=Math.max(p.offsetHeight,dlg.clientHeight),m=v("--m"),r=H-v("--t")-v("--b");if(m<f*.6)p.style.minHeight=v("--t")+v("--b")+Math.max(0,Math.ceil(r/m-.02))*m+"px"}
-addEventListener("resize",snap);
+// make a framed page or section a whole number of middle pieces tall, so the painted sides join up with the bottom
+function snap(box,el){box=box&&box.nodeType?box:dlg;el=el||$("#prof .prof");if(!el||!box.classList.contains("framed"))return;
+ el.style.minHeight="";const c=getComputedStyle(box),i=document.createElement("i");i.style.cssText="position:absolute;width:var(--fw)";el.append(i);const f=i.offsetWidth;i.remove();
+ const v=k=>parseFloat(c.getPropertyValue(k))*f,H=Math.max(el.offsetHeight,box===dlg?dlg.clientHeight:0),m=v("--m"),r=H-v("--t")-v("--b");
+ if(m<f*.6)el.style.minHeight=v("--t")+v("--b")+Math.max(0,Math.ceil(r/m-.02))*m+"px"}
+addEventListener("resize",()=>snap());
+if(window.ResizeObserver){const ro=new ResizeObserver(es=>es.forEach(e=>{const s=e.target.parentNode;snap(s,s)}));document.querySelectorAll(".sec.framed>.wrap").forEach(w=>ro.observe(w))}
 addEventListener("hashchange",show);show();
 
 // ---- where to start

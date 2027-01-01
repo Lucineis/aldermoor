@@ -253,3 +253,23 @@ html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
 @media(min-width:760px){.f-crypt .two{grid-template-columns:1fr;gap:1.6rem}.f-crypt dl{display:grid;grid-template-columns:1fr 1fr;gap:0 2.500rem}.f-crypt .two>div{text-align:center}.sec.f-crypt{--open:.44}}
 @media(min-width:760px) and (max-width:1216px){.sec.framed{--fw:104vw}.sec.framed>.wrap{width:62vw}.sec.framed::after{display:none}}
 /*sizes*/.f-bram{--t:0.98;--m:0.604;--b:0.596}.f-corwin{--t:0.992;--m:0.532;--b:0.46}.f-crypt{--t:0.952;--m:0.364;--b:0.868}.f-dax{--t:1.004;--m:0.276;--b:0.848}.f-emeric{--t:0.912;--m:0.524;--b:0.548}.f-evaric{--t:1.012;--m:0.748;--b:0.444}.f-feast{--t:1.012;--m:0.344;--b:0.564}.f-garrick{--t:0.972;--m:0.184;--b:0.484}.f-hadrian{--t:0.996;--m:0.668;--b:0.58}.f-isembard{--t:0.668;--m:0.156;--b:0.94}.f-road{--t:0.96;--m:0.264;--b:0.88}.f-sargon{--t:0.98;--m:0.36;--b:0.596}.f-skarn{--t:0.948;--m:0.252;--b:0.876}.f-sylvain{--t:0.908;--m:0.38;--b:0.924}.f-torsten{--t:0.944;--m:1.084;--b:0.632}.f-wall{--t:0.948;--m:0.884;--b:0.508}/*end*/
+
+/* crisp painted walls for big screens, phones keep the small ones */
+@media(min-width:1000px){
+.f-garrick{--f1:url(img/frames/garrick-top-xl.webp);--f2:url(img/frames/garrick-mid-xl.webp);--f3:url(img/frames/garrick-bot-xl.webp)}
+.f-evaric{--f1:url(img/frames/evaric-top-xl.webp);--f2:url(img/frames/evaric-mid-xl.webp);--f3:url(img/frames/evaric-bot-xl.webp)}
+.f-torsten{--f1:url(img/frames/torsten-top-xl.webp);--f2:url(img/frames/torsten-mid-xl.webp);--f3:url(img/frames/torsten-bot-xl.webp)}
+.f-skarn{--f1:url(img/frames/skarn-top-xl.webp);--f2:url(img/frames/skarn-mid-xl.webp);--f3:url(img/frames/skarn-bot-xl.webp)}
+.f-corwin{--f1:url(img/frames/corwin-top-xl.webp);--f2:url(img/frames/corwin-mid-xl.webp);--f3:url(img/frames/corwin-bot-xl.webp)}
+.f-isembard{--f1:url(img/frames/isembard-top-xl.webp);--f2:url(img/frames/isembard-mid-xl.webp);--f3:url(img/frames/isembard-bot-xl.webp)}
+.f-hadrian{--f1:url(img/frames/hadrian-top-xl.webp);--f2:url(img/frames/hadrian-mid-xl.webp);--f3:url(img/frames/hadrian-bot-xl.webp)}
+.f-sargon{--f1:url(img/frames/sargon-top-xl.webp);--f2:url(img/frames/sargon-mid-xl.webp);--f3:url(img/frames/sargon-bot-xl.webp)}
+.f-emeric{--f1:url(img/frames/emeric-top-xl.webp);--f2:url(img/frames/emeric-mid-xl.webp);--f3:url(img/frames/emeric-bot-xl.webp)}
+.f-bram{--f1:url(img/frames/bram-top-xl.webp);--f2:url(img/frames/bram-mid-xl.webp);--f3:url(img/frames/bram-bot-xl.webp)}
+.f-dax{--f1:url(img/frames/dax-top-xl.webp);--f2:url(img/frames/dax-mid-xl.webp);--f3:url(img/frames/dax-bot-xl.webp)}
+.f-sylvain{--f1:url(img/frames/sylvain-top-xl.webp);--f2:url(img/frames/sylvain-mid-xl.webp);--f3:url(img/frames/sylvain-bot-xl.webp)}
+.f-crypt{--f1:url(img/frames/crypt-top-xl.webp);--f2:url(img/frames/crypt-mid-xl.webp);--f3:url(img/frames/crypt-bot-xl.webp)}
+.f-wall{--f1:url(img/frames/wall-top-xl.webp);--f2:url(img/frames/wall-mid-xl.webp);--f3:url(img/frames/wall-bot-xl.webp)}
+.f-feast{--f1:url(img/frames/feast-top-xl.webp);--f2:url(img/frames/feast-mid-xl.webp);--f3:url(img/frames/feast-bot-xl.webp)}
+.f-road{--f1:url(img/frames/road-top-xl.webp);--f2:url(img/frames/road-mid-xl.webp);--f3:url(img/frames/road-bot-xl.webp)}
+}

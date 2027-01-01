@@ -219,6 +219,10 @@ html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
  .show{width:100%}.info{width:100%;padding:1rem 0 0}.info h2{font-size:3.900rem}
 }
 @media(min-width:760px) and (max-width:1060px){#prof{--fw:122vw!important}.prof,.framed .prof{grid-template-columns:31vw 35vw;gap:3vw}.info h2{font-size:3.200rem}}
+.f-corwin{--f1:url(img/frames/corwin-top.webp);--f2:url(img/frames/corwin-mid.webp);--f3:url(img/frames/corwin-bot.webp);--wall:#0d0c0d;--open:.37;--sill:.36;--fw:110vw}
+.f-isembard{--f1:url(img/frames/isembard-top.webp);--f2:url(img/frames/isembard-mid.webp);--f3:url(img/frames/isembard-bot.webp);--wall:#04150f;--open:.25;--sill:.45;--fw:118vw}
+.f-hadrian{--f1:url(img/frames/hadrian-top.webp);--f2:url(img/frames/hadrian-mid.webp);--f3:url(img/frames/hadrian-bot.webp);--wall:#22050c;--open:.32;--sill:.41;--fw:106vw}
+.f-sargon{--f1:url(img/frames/sargon-top.webp);--f2:url(img/frames/sargon-mid.webp);--f3:url(img/frames/sargon-bot.webp);--wall:#0e0b09;--open:.3;--sill:.4;--fw:112vw}
 /* the main sections */
 .f-crypt{--f1:url(img/frames/crypt-top.webp);--f2:url(img/frames/crypt-mid.webp);--f3:url(img/frames/crypt-bot.webp);--wall:#0b0b0d;--open:.37;--sill:.45;--fw:116vw}
 .f-wall{--f1:url(img/frames/wall-top.webp);--f2:url(img/frames/wall-mid.webp);--f3:url(img/frames/wall-bot.webp);--wall:#0b1422;--open:.29;--sill:.31;--fw:126vw}
@@ -244,4 +248,4 @@ html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
 }
 @media(min-width:760px){.f-crypt .two{grid-template-columns:1fr;gap:1.6rem}.f-crypt dl{display:grid;grid-template-columns:1fr 1fr;gap:0 2.500rem}.f-crypt .two>div{text-align:center}.sec.f-crypt{--open:.44}}
 @media(min-width:760px) and (max-width:1216px){.sec.framed{--fw:104vw}.sec.framed>.wrap{width:62vw}.sec.framed::after{display:none}}
-/*sizes*/.f-crypt{--t:0.952;--m:0.364;--b:0.868}.f-evaric{--t:1.012;--m:0.748;--b:0.444}.f-feast{--t:1.012;--m:0.344;--b:0.564}.f-garrick{--t:0.972;--m:0.184;--b:0.484}.f-road{--t:0.96;--m:0.264;--b:0.88}.f-skarn{--t:0.948;--m:0.252;--b:0.876}.f-torsten{--t:0.944;--m:1.084;--b:0.632}.f-wall{--t:0.948;--m:0.884;--b:0.508}/*end*/
+/*sizes*/.f-corwin{--t:0.992;--m:0.532;--b:0.46}.f-crypt{--t:0.952;--m:0.364;--b:0.868}.f-evaric{--t:1.012;--m:0.748;--b:0.444}.f-feast{--t:1.012;--m:0.344;--b:0.564}.f-garrick{--t:0.972;--m:0.184;--b:0.484}.f-hadrian{--t:0.996;--m:0.668;--b:0.58}.f-isembard{--t:0.668;--m:0.156;--b:0.94}.f-road{--t:0.96;--m:0.264;--b:0.88}.f-sargon{--t:0.98;--m:0.36;--b:0.596}.f-skarn{--t:0.948;--m:0.252;--b:0.876}.f-torsten{--t:0.944;--m:1.084;--b:0.632}.f-wall{--t:0.948;--m:0.884;--b:0.508}/*end*/

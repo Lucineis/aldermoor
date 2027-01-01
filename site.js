@@ -64,7 +64,7 @@ addEventListener("hashchange",show);show();
 const mb=$(".mood"),io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()),{rootMargin:"80px"});
 mb.insertAdjacentHTML("afterend",'<p class="say lede"></p>');
 function mood(k){$$("button",mb).forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k));io.disconnect();$(".say").textContent=MOODS[k][2];
- $(".picks").innerHTML=MOODS[k][1].map(by).map(m=>`<button class="pick" data-man="${m.id}" aria-label="${m.name}, ${m.title}"><video src="img/banners/${m.id}.mp4" poster="img/banners/${m.id}.jpg" muted loop playsinline preload="none"></video><span>${m.hook}</span></button>`).join("");
+ $(".picks").innerHTML=MOODS[k][1].map(by).map(m=>`<button class="pick" data-man="${m.id}" aria-label="${m.name}, ${m.title}"><video src="img/banners/${m.id}.mp4?v=2" poster="img/banners/${m.id}.jpg?v=2" muted loop playsinline preload="none"></video><span>${m.hook}</span></button>`).join("");
  if(!still)$$(".picks video").forEach(v=>{v.muted=true;io.observe(v)})}
 for(const k in MOODS){const b=document.createElement("button");b.dataset.k=k;b.textContent=MOODS[k][0];b.onclick=()=>mood(k);mb.append(b)}mood("funny");
 $(".order").innerHTML=MEN.map(m=>`<li class="${isD(m.id)?"dr":""}"><button data-man="${m.id}"><img src="img/faces/${m.id}.jpg" alt="" loading="lazy" width="160" height="160"><span><b>${m.name}</b><span>${m.when}</span></span></button></li>`).join("");

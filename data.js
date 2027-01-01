@@ -156,3 +156,6 @@ window.SECRETS=[
 ["peregrine","What does the late letter say?","\"Thank you for the bunk.\""],
 ["balthazar","Why did he knock at your house?","He got the wrong door. His friend lives two miles up the hill, behind another blue one, and he isn't dead. He's making wine."]
 ];
+
+// men whose painted frame is in img/frames (id-top, id-mid, id-bot)
+window.FRAMED=["garrick","evaric","torsten","skarn"];

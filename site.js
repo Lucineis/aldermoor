@@ -33,10 +33,12 @@ $(".plain",cof).onclick=()=>{open=open.size===8?new Set:new Set(DRAGONS);tally()
 
 // ---- each man's own page
 const ties=m=>`<ul class="ties">${Object.entries(m.ties).map(([k,v])=>`<li><button data-man="${k}">${by(k).s}</button><br>${v}</li>`).join("")}</ul>`;
+const FRAMED=window.FRAMED||[];
 const TITLE=document.title,dlg=$("#prof");let home=0;
 function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();return}
  const d=isD(m.id),link=(window.BOT_LINKS||{})[m.id],i=MEN.indexOf(m),n=MEN[i+1],pr=PAIRS.find(p=>p.includes(m.id)),other=by(pr[d?0:1]);
- dlg.innerHTML=`<div class="bar"><button class="close">Close</button></div><div class="prof"><div class="pic"><img src="img/men/${m.id}.jpg" alt="${m.name}">${d?`<img class="wyrm" src="img/dragons/${m.id}.jpg" alt="${m.name} as a dragon"><button class="shiftb" aria-pressed="false">Make him a dragon</button>`:""}</div><div class="info">
+ dlg.className=FRAMED.includes(m.id)?"framed f-"+m.id:"";
+ dlg.innerHTML=`<div class="bar"><button class="close">Close</button></div><div class="prof"><div class="show"><div class="pic"><img src="img/men/${m.id}.jpg" alt="${m.name}">${d?`<img class="wyrm" src="img/dragons/${m.id}.jpg" alt="${m.name} as a dragon">`:""}</div>${d?`<button class="shiftb" aria-pressed="false">Make him a dragon</button>`:""}</div><div class="info">
  <h2 id="pname" tabindex="-1" autofocus>${m.name}</h2><p class="ti">${m.title}. ${m.looks}.</p><p class="hook">${m.hook}</p><p class="about">${m.about}</p>
  ${m.last?'<p class="warn">Leave him until last. Everybody turns up at the end of his.</p>':m.id==="aurelian"?'<p class="warn">Keep his tenth greeting back until you\'ve played the others.</p>':""}
  ${link?`<a class="go" href="${encodeURI(link)}" target="_blank" rel="noopener">Play ${m.s}</a>`:""}
@@ -45,10 +47,14 @@ function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();
  <h3>${d?(m.last?"The man who read to him":"The man who got him"):(m.id==="aurelian"?"The dragon who listened":"The dragon he got")}</h3><p>${pr[2]}</p>
  <h3>Everybody else</h3>${ties(m)}
  ${n?`<button class="next" data-man="${n.id}"><img src="img/faces/${n.id}.jpg" alt=""><span>Next in the story<b>${n.name}</b></span></button>`:""}</div></div>`;
- if(!dlg.open){home=scrollY;dlg.showModal()}dlg.scrollTop=0;document.title=m.name+" | "+TITLE}
+ if(!dlg.open){home=scrollY;dlg.showModal()}dlg.scrollTop=0;snap();document.title=m.name+" | "+TITLE}
 dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest(".close"))return dlg.close();
- const s=e.target.closest(".shiftb");if(s){const o=s.parentNode.classList.toggle("shift");s.textContent=o?"Bring him back":"Make him a dragon";s.setAttribute("aria-pressed",o)}});
+ const s=e.target.closest(".shiftb");if(s){const o=dlg.querySelector(".pic").classList.toggle("shift");s.textContent=o?"Bring him back":"Make him a dragon";s.setAttribute("aria-pressed",o)}});
 dlg.addEventListener("close",()=>{document.title=TITLE;if(by(location.hash.slice(1)))history.replaceState(null,"",location.pathname+location.search);scrollTo({top:home,behavior:"instant"})});
+// make the page a whole number of middle pieces tall, so the painted sides join up with the bottom
+function snap(){const p=$("#prof .prof");if(!p||!dlg.classList.contains("framed"))return;p.style.minHeight="";const c=getComputedStyle(dlg),pr=document.createElement("i");pr.style.cssText="position:absolute;width:var(--fw)";p.append(pr);const f=pr.offsetWidth;pr.remove();
+ const v=k=>parseFloat(c.getPropertyValue(k))*f,H=Math.max(p.offsetHeight,dlg.clientHeight),m=v("--m"),r=H-v("--t")-v("--b");if(m<f*.6)p.style.minHeight=v("--t")+v("--b")+Math.max(0,Math.ceil(r/m-.02))*m+"px"}
+addEventListener("resize",snap);
 addEventListener("hashchange",show);show();
 
 // ---- where to start

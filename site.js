@@ -42,6 +42,7 @@ function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();
  <h2 id="pname" tabindex="-1" autofocus>${m.name}</h2><p class="ti">${m.title}. ${m.looks}.</p><p class="hook">${m.hook}</p><p class="about">${m.about}</p>
  ${m.last?'<p class="warn">Leave him until last. Everybody turns up at the end of his.</p>':m.id==="aurelian"?'<p class="warn">Keep his tenth greeting back until you\'ve played the others.</p>':""}
  ${link?`<a class="go" href="${encodeURI(link)}" target="_blank" rel="noopener">Play ${m.s}</a>`:""}
+ <video class="mban" ${matchMedia("(prefers-reduced-motion:reduce)").matches?"":"autoplay"} muted loop playsinline preload="metadata" src="img/banners/${m.id}.mp4?v=2" poster="img/banners/${m.id}.jpg?v=2" aria-hidden="true"></video>
  <p class="said">"${m.quote}"</p>
 
  <h3>${d?(m.last?"The man who read to him":"The man who got him"):(m.id==="aurelian"?"The dragon who listened":"The dragon he got")}</h3><p>${pr[2]}</p>
